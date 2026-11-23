@@ -1,6 +1,6 @@
 # Telegram Mini Apps Catalog
 
-> A verified catalog of 29 Telegram Mini Apps. Every entry is re-checked weekly, including whether the Telegram bot still exists. Last verified 2026-11-16.
+> A verified catalog of 29 Telegram Mini Apps. Every entry is re-checked weekly, including whether the Telegram bot still exists. Last verified 2026-11-23.
 
 Entries flagged as inactive or unreachable are marked as such below rather than silently removed.
 
@@ -43,6 +43,6 @@ Structured data: https://github.com/coolpac/telegram-mini-apps-catalog/blob/main
 
 ## Libraries & Templates
 
-- [Authentication using TMA using nestJS and NextJS](https://github.com/e3ob/Telegram-Mini-App-Auth): Template for authentication in a Telegram Mini App using NestJS. [no commits in 18 months]
+- [Authentication using TMA using nestJS and NextJS](https://github.com/e3ob/Telegram-Mini-App-Auth): Template for authentication in a Telegram Mini App using NestJS. [no commits in 19 months]
 - [twa-nextjs-monorepo-starter](https://github.com/eugeneshilow/twa-nextjs-monorepo-starter): Starter template for Telegram Mini Apps using Next.js in a pnpm monorepo.
 - [Types for Telegram Web Apps (TWA) SDK](https://github.com/fullpipe/twa-sdk-types): Types for Telegram Web Apps (TWA) SDK. Fast updates.
