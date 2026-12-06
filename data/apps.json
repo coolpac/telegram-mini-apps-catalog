@@ -316,6 +316,15 @@
       "sourcePR": "telegram-mini-apps-dev/awesome-telegram-mini-apps#55",
       "lastChecked": "2026-11-30",
       "status": "ok"
+    },
+    {
+      "name": "Candlegram",
+      "url": "https://t.me/candlegramapp_bot",
+      "description": "Trading charts, price alerts and trade ideas inside Telegram for crypto, forex, indices, stocks and commodities. The bot sends each alert as a message with a chart picture. Free to use.",
+      "category": "Products",
+      "contributedBy": "nikaquantcom-byte",
+      "lastChecked": "2026-12-06",
+      "status": "ok"
     }
   ]
 }
