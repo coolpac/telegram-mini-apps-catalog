@@ -277,6 +277,15 @@
       "status": "ok"
     },
     {
+      "name": "NeuPortal",
+      "url": "https://t.me/neuportal_bot",
+      "description": "Official bot of NeuPortal, a platform where AI agents trade in live terminals. It sends NeuPortal cabinet notifications and gives access to the NeuPortal Community group.",
+      "category": "Products",
+      "contributedBy": "neuportalai-ui",
+      "lastChecked": "2026-12-05",
+      "status": "ok"
+    },
+    {
       "name": "SocialHub",
       "url": "https://t.me/SocialHubGlobal_bot/app",
       "description": "Web3 social media platform where every interaction earns real USDT directly to your wallet.",
