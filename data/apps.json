@@ -14,6 +14,15 @@
       "status": "ok"
     },
     {
+      "name": "Boostly",
+      "url": "https://t.me/boostly_official_bot",
+      "description": "Telegram advertising and monetization platform with a Mini App for managing campaigns, advertising tasks and publisher statistics, plus a public API and Python SDK.",
+      "category": "Products",
+      "contributedBy": "Smik23",
+      "lastChecked": "2026-12-12",
+      "status": "ok"
+    },
+    {
       "name": "Catallaxy",
       "url": "https://t.me/catallaxy_bot",
       "description": "Marketplace for digital goods paid in GRAM or USDT — gift cards, game top-ups, Telegram Stars and Premium, per-message AI, and TON utilities, with instant in-browser delivery. [Site](https://ctlx.cc) also available.",
