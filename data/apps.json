@@ -316,6 +316,15 @@
       "sourcePR": "telegram-mini-apps-dev/awesome-telegram-mini-apps#55",
       "lastChecked": "2026-12-07",
       "status": "ok"
+    },
+    {
+      "name": "Playgram • Mini App Store",
+      "url": "https://t.me/PlaygramStoreBot",
+      "description": "Independent directory and discovery store for Telegram Mini Apps and Bots across 12+ categories, featuring real-time charts, multi-language support, and a self-serve developer publishing studio.",
+      "category": "Products",
+      "contributedBy": "playgram-dev",
+      "lastChecked": "2026-12-14",
+      "status": "ok"
     }
   ]
 }
