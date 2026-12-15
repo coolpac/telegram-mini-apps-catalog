@@ -1,7 +1,7 @@
 {
   "repo": "coolpac/telegram-mini-apps-catalog",
   "updated": "2026-12-15",
-  "count": 29,
+  "count": 30,
   "apps": [
     {
       "name": "Arena Defense",
@@ -273,6 +273,15 @@
       "category": "Products",
       "contributedBy": "spi4kavg",
       "sourcePR": "telegram-mini-apps-dev/awesome-telegram-mini-apps#57",
+      "lastChecked": "2026-12-15",
+      "status": "ok"
+    },
+    {
+      "name": "Lora Pro",
+      "url": "https://t.me/mono_me_bot",
+      "description": "Create portraits or animate a still photo in Telegram by applying a template to your own picture. Starter credits are available before paid top-ups.",
+      "category": "Products",
+      "contributedBy": "Bemosha",
       "lastChecked": "2026-12-15",
       "status": "ok"
     },
