@@ -298,6 +298,15 @@
       "maintainerNote": "Maintained by the same people who maintain this list — listed under the same rules as everything else, with no preferential placement."
     },
     {
+      "name": "TradingStation",
+      "url": "https://t.me/TradStation_bot?startapp",
+      "description": "A Telegram trading terminal for Hyperliquid perpetuals with PnL analytics and tournaments. Its rewards program includes StationPoints and mystery cases with possible USDT rewards or collectible Telegram gifts.",
+      "category": "Products",
+      "contributedBy": "wh0am1lol13",
+      "lastChecked": "2026-12-11",
+      "status": "ok"
+    },
+    {
       "name": "YupSoul",
       "url": "https://t.me/Yup_Soul_bot",
       "description": "A music oracle: a personal song from your birth date, plus a daily AI oracle chat.",
