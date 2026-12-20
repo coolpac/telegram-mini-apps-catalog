@@ -316,6 +316,15 @@
       "sourcePR": "telegram-mini-apps-dev/awesome-telegram-mini-apps#55",
       "lastChecked": "2026-12-15",
       "status": "ok"
+    },
+    {
+      "name": "Play Together",
+      "url": "https://t.me/seabattle_arm_bot",
+      "description": "Classic multiplayer board games to play with friends in Telegram: Battleship for up to 4 players or 2 vs 2, checkers including a 4-player mode, backgammon, lotto, hangman and tic-tac-toe. Create a game, share the link, or play against the computer.",
+      "category": "Games",
+      "contributedBy": "lvardanyan610-ops",
+      "lastChecked": "2026-12-20",
+      "status": "ok"
     }
   ]
 }
