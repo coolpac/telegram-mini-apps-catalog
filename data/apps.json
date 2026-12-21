@@ -316,6 +316,15 @@
       "sourcePR": "telegram-mini-apps-dev/awesome-telegram-mini-apps#55",
       "lastChecked": "2026-12-21",
       "status": "ok"
+    },
+    {
+      "name": "Crowns Arena",
+      "url": "https://t.me/crownsarena_bot",
+      "description": "Community gaming platform for verified quests, XP progression and arena competitions, available on Telegram and the web with TON wallet integration.",
+      "category": "Games",
+      "contributedBy": "veluxesalonny-design",
+      "lastChecked": "2026-12-16",
+      "status": "ok"
     }
   ]
 }
