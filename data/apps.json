@@ -1,7 +1,7 @@
 {
   "repo": "coolpac/telegram-mini-apps-catalog",
   "updated": "2026-12-21",
-  "count": 29,
+  "count": 30,
   "apps": [
     {
       "name": "Arena Defense",
@@ -284,6 +284,15 @@
       "contributedBy": "ApertumGrid",
       "sourcePR": "telegram-mini-apps-dev/awesome-telegram-mini-apps#53",
       "lastChecked": "2026-12-21",
+      "status": "ok"
+    },
+    {
+      "name": "StarGate",
+      "url": "https://t.me/stargateton_bot",
+      "description": "Swap Telegram Stars for GRAM, USDT, ETH, BTC or BCH, and crypto between networks. The exact amount you receive is shown before you pay. Stars swaps can be held for up to 21 days because of the Telegram refund period.",
+      "category": "Products",
+      "contributedBy": "stargate-io",
+      "lastChecked": "2026-12-25",
       "status": "ok"
     },
     {
