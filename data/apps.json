@@ -54,6 +54,15 @@
       "status": "ok"
     },
     {
+      "name": "Nova Miner",
+      "url": "https://t.me/NovaMinerRadmanBot",
+      "description": "Earn NOVA points, complete missions, play mini-games, climb the leaderboard and join gift events. Daily check-ins, mining, gift spins and a daily cipher.",
+      "category": "Games",
+      "contributedBy": "Mo3wer3",
+      "lastChecked": "2026-12-27",
+      "status": "ok"
+    },
+    {
       "name": "Playful Mind",
       "url": "https://t.me/playful_mind_bot/play?startapp=cat_awesome_tma",
       "description": "A small collection of calm brain games (memory & logic) — a few quiet minutes a day, free, no ads.",
