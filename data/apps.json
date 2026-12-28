@@ -257,7 +257,13 @@
       "status": "ok"
     },
     {
-      "name": "Invoice Generator",
+      "name": "Hamdel",
+      "url": "https://t.me/GetHamdelBot",   
+      "description": "Persian dating mini app for adults aged 18+. Create a profile, match and chat inside Telegram.",
+      "category": "Products",
+      "contributedBy": "Mosinza" 
+    },  
+    {       "name": "Invoice Generator",
       "url": "https://t.me/freelance_inv_bot",
       "description": "Create and send professional invoices to clients directly inside Telegram.",
       "category": "Products",
