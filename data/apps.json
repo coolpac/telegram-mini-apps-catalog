@@ -277,7 +277,7 @@
       "status": "ok"
     },
     {
-      "name": "SocialHub",
+      "name": "Simchi",       "url": "https://t.me/GetSimchiBot",       "description": "Virtual numbers and verification codes in Telegram: buy a virtual number, receive codes in the mini app, and get a wallet refund if no code arrives.",       "category": "Products",       "contributedBy": "Mosinza",       "lastChecked": "2026-12-28",       "status": "ok"     },     {       "name": "SocialHub",,
       "url": "https://t.me/SocialHubGlobal_bot/app",
       "description": "Web3 social media platform where every interaction earns real USDT directly to your wallet.",
       "category": "Products",
