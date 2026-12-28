@@ -8,7 +8,7 @@ has been untouched.
 
 **Submissions get a decision within 7 days.** See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-- **29 apps**, last verified **2026-12-21**
+- **29 apps**, last verified **2026-12-28**
 - **3** flagged as inactive — listed, but marked, not quietly left to rot
 - Machine-readable copy: [`data/apps.json`](data/apps.json)
 - Every entry records who contributed it and when it was last checked
@@ -32,7 +32,7 @@ has been untouched.
 - [Gategram](https://gategram.app) - Sell digital content on Telegram with native Stars payments. Open-source, 95% creator earnings.
 - [Invoice Generator](https://t.me/freelance_inv_bot) - Create and send professional invoices to clients directly inside Telegram.
 - [Lexicon](https://t.me/lexicon_snap_bot?startapp=cat_awesome) - Flashcards for memorizing foreign words: own decks by language pair, auto-translate suggestions, streaks and reminders. Pixel-art UI, EN/RU/PT/ES/FR.
-- [SocialHub](https://t.me/SocialHubGlobal_bot/app) - Web3 social media platform where every interaction earns real USDT directly to your wallet.
+- [SocialHub](https://t.me/SocialHubGlobal_bot/app) - Web3 social media platform where every interaction earns real USDT directly to your wallet.  ⚠️ *Telegram shows a placeholder page ('Telegram: Contact @SocialHubGlobal_bot') — the bot no longer exists*
 - [StoriesFly](https://t.me/instanavy_bot) - View public Instagram stories anonymously, download media in HD, and track follower and unfollower changes with alerts inside Telegram. Public accounts only, 20 languages.
 - [YupSoul](https://t.me/Yup_Soul_bot) - A music oracle: a personal song from your birth date, plus a daily AI oracle chat.
 - [Zodiac Info](https://t.me/zodiac_info_bot) - Daily horoscopes, numerology, and moon day insights. Free to use, with full EN/RU localization.

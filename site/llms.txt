@@ -1,6 +1,6 @@
 # Telegram Mini Apps Catalog
 
-> A verified catalog of 29 Telegram Mini Apps. Every entry is re-checked weekly, including whether the Telegram bot still exists. Last verified 2026-12-21.
+> A verified catalog of 29 Telegram Mini Apps. Every entry is re-checked weekly, including whether the Telegram bot still exists. Last verified 2026-12-28.
 
 Entries flagged as inactive or unreachable are marked as such below rather than silently removed.
 
@@ -17,7 +17,7 @@ Structured data: https://github.com/coolpac/telegram-mini-apps-catalog/blob/main
 - [Gategram](https://gategram.app): Sell digital content on Telegram with native Stars payments. Open-source, 95% creator earnings.
 - [Invoice Generator](https://t.me/freelance_inv_bot): Create and send professional invoices to clients directly inside Telegram.
 - [Lexicon](https://t.me/lexicon_snap_bot?startapp=cat_awesome): Flashcards for memorizing foreign words: own decks by language pair, auto-translate suggestions, streaks and reminders. Pixel-art UI, EN/RU/PT/ES/FR.
-- [SocialHub](https://t.me/SocialHubGlobal_bot/app): Web3 social media platform where every interaction earns real USDT directly to your wallet.
+- [SocialHub](https://t.me/SocialHubGlobal_bot/app): Web3 social media platform where every interaction earns real USDT directly to your wallet. [unreachable: Telegram shows a placeholder page ('Telegram: Contact @SocialHubGlobal_bot') — the bot no longer exists]
 - [StoriesFly](https://t.me/instanavy_bot): View public Instagram stories anonymously, download media in HD, and track follower and unfollower changes with alerts inside Telegram. Public accounts only, 20 languages.
 - [YupSoul](https://t.me/Yup_Soul_bot): A music oracle: a personal song from your birth date, plus a daily AI oracle chat.
 - [Zodiac Info](https://t.me/zodiac_info_bot): Daily horoscopes, numerology, and moon day insights. Free to use, with full EN/RU localization.
